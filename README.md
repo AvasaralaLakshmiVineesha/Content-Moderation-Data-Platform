@@ -1,4 +1,4 @@
-# SafeFeed: Context-Aware Content Moderation with Generative AI
+# Content Moderation Data Platform
 
 SafeFeed is an innovative platform that harnesses the power of Generative AI and Large Language Models (LLMs) to revolutionize content moderation on social media platforms like Reddit. It aims to create healthier online communities by ensuring that the shared content adheres to community guidelines while preserving the essence of open discussions.
 
